@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+    <title>Perfil Web</title>
+</head>
+<body>
+    <header class="cabecalho">
+        <img 
+        id="avatar"
+        src="https://img.freepik.com/premium-vector/default-avatar-profile-icon-social-media-user-image-gray-avatar-icon-blank-profile-silhouette-vector-illustration_561158-3407.jpg?semt=ais_hybrid&w=740&q=80"
+        alt="Foto de Perfil">
+
+        <h1>Nome: Jesús Miguel </h1>
+        <p class="profissao">Engenheiro de Software</p>
+
+        <nav>
+            <ul>
+                <li><a href="#">Habilidades</a></li>
+                <li><a href="#">Contato</a></li>
+                <li><a href="#">GitHub</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <main id="conteudo-principal">
+        <h2>Minhas Habilidades</h2>
+        <article class="card">
+        <h3>Python</h3>
+        <p>Domínio da linguagem Python para resolução de problemas, lógica de programação, automação de tarefas e desenvolvimento de projetos do zero.</p>
+        <span class="nivel">Intermediario</span>
+        </article>
+
+        <article class="card">
+        <h3>Java</h3>
+        <p>Desenvolvimento orientado a objetos com Java, criação de aplicações robustas, uso de coleções e estruturas de dados.</p>
+        <span class="nivel">Avançado</span>
+        </article>
+
+        <article class="card">
+        <h3>Banco de Dados</h3>
+        <p>Modelagem e consulta de banco de dados relacionais com SQL, criação de tabelas, relacionamentos e otimização de queries.</p>
+        <span class="nivel">Avançado</span>
+        </article>
+    </main>
+
+
+    <section id="contato">
+        <h2>Contato</h2>
+        <form>
+            <label for="nome">Nome completo </label>
+            <input type="text" 
+            id="nome"
+             name="nome" 
+             placeholder="seu nome" 
+             required maxlength="50" 
+             />
+            
+            <label for="email">Email</label>
+            <input type="email"
+             id="email" 
+             name="email" 
+             placeholder="seu email" 
+             required maxlength="40"
+             />
+
+            <label for="mensagem">Mensagem</label>
+           <textarea 
+           id="mensagem" 
+           name="mensagem" 
+           rows="4" 
+           placeholder="Escreva sua mensagem aqui..." 
+           maxlength="300"
+           ></textarea>
+           
+           <label for="asunto">Asunto</label>
+           <select id="asunto" name="asunto">
+            <option value="trablho">Proposta de Trabalho</option>
+            <option value="freelance">Projeto de Freelance</option>
+            <option value="outro">Outro</option>
+           </select>
+
+           <button type="submit">Enviar Mensagem</button>
+        </form>
+    </section>
+    <footer>
+        <p>© 2025 Jesús Miguel</p>
+    </footer>
+</body>
+</html>

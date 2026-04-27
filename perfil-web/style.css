@@ -1,0 +1,94 @@
+:root { --cor-primaria: #2F6EB5; --cor-fundo: #F5F5F5; }
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+.cabecalho{
+    display:flex;
+    align-items: center;
+    gap: 1.25rem;
+    background:var(--cor-primaria);
+    padding: 1.25rem 2.5rem;
+}
+#avatar{
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    border: 3px solid #ccc;
+}
+nav ul{
+    list-style: none;
+    display: flex;
+    gap: 0.25rem;
+}
+nav a{
+    text-decoration: none;
+}
+nav a:hover{
+   background-color: black;
+}
+#conteudo-principal{
+    display: grid;
+    
+
+}
+.card{
+    background: var(--cor-primaria);
+    border-radius: 20px;
+    box-shadow: 0 4px 20px rgba(47, 110, 181, 0.12);
+    padding: 2rem 1.75rem;
+}
+.card:hover{
+    transform:scale(1.03);
+}
+.nivel{
+    display: inline-block;
+    padding: 0.28rem 0.8rem;
+    border-radius: 999px;
+    font-size: 0.78rem;
+    background:rgba(47,110,181,0.12);
+
+}
+#contato{
+    max-width: 640px;
+    margin: 0 auto;
+    padding: 4rem 2rem;
+}
+input, textarea, select{
+    width: 100%;
+    padding:  0.7rem 0.95rem;
+    border:1.5px solid #ccc;
+    border-radius: 12px;
+}
+input:focus, textarea:focus, select:focus{
+    outline: 2px solid var(--cor-primaria);
+}
+input:valid{
+    border-color: green;
+}
+input:invalid{
+    border-color:red;
+}
+button[type="submit"]{
+    background: var(--cor-primaria);
+    color: white;
+    cursor: pointer;
+}
+button[type="submit"]:hover{
+    background: #1e4f85;
+
+}
+body{
+    background: var(--cor-fundo);
+}
+h2{
+    display: flex;
+    justify-content: center;
+}
+.dark {
+    background: #1a1a1a;
+    color: white;
+}
+
+.card.ativo {
+    border: 2px solid var(--cor-primaria);
+    transform: scale(1.05);
+}
